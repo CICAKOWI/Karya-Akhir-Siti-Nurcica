@@ -1,0 +1,10 @@
+{
+  "description": "Simplifies task management by enabling users to create, organize, and track their daily activities efficiently in one platform.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

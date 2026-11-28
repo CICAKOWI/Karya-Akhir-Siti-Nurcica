@@ -1,0 +1,42 @@
+{
+  "kelas": [
+    "a",
+    "ba",
+    "ca",
+    "da",
+    "e",
+    "e_taling",
+    "eu",
+    "fa",
+    "ga",
+    "ha",
+    "i",
+    "ja",
+    "ka",
+    "kha",
+    "la",
+    "ma",
+    "na",
+    "nga",
+    "nya",
+    "o",
+    "pa",
+    "qa",
+    "ra",
+    "sa",
+    "sya",
+    "ta",
+    "u",
+    "va",
+    "wa",
+    "xa",
+    "ya",
+    "za"
+  ],
+  "ukuran_input": [
+    224,
+    224
+  ],
+  "nilai_piksel": "0-255 (float32), Rescaling ada di dalam model",
+  "pra_pemrosesan": "preprocessing_aksara.normalisasi_citra(gambar) WAJIB dipanggil sebelum model"
+}

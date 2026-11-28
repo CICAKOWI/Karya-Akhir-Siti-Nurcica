@@ -1,0 +1,3 @@
+arch,terbaik,lr,unfreeze,val_skor,val_pub_acc,val_hw_acc,val_skor_konfigurasi_sekarang,selisih_skor_vs_sekarang,sama_dengan_konfigurasi_sekarang
+mobilenet_v2,penuh,0.0001,0.6,0.2067880742251873,0.9937007874015747,0.96875,0.2067880742251873,0.0,True
+efficientnet_b0,penuh,0.0001,0.6,0.17699077725410461,0.9937007874015747,0.9642857142857143,0.17699077725410461,0.0,True

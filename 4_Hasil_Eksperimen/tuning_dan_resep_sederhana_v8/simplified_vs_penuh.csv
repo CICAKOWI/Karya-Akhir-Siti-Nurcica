@@ -1,0 +1,9 @@
+arch,subset,resep,n_seed,acc_rata,acc_sd,per_seed,konfigurasi_penuh_sama_dengan_terbaik
+mobilenet_v2,test_publik,sederhana,3,0.9936808846761452,0.001579778830963663,s42:0.9937 | s43:0.9921 | s44:0.9953,True
+mobilenet_v2,test_publik,penuh (Tahap A),1,0.995260663507109,,s42:0.9953,True
+mobilenet_v2,test_tulisan_tangan,sederhana,3,0.9261044176706826,0.009738438275487685,s42:0.9277 | s43:0.9157 | s44:0.9349,True
+mobilenet_v2,test_tulisan_tangan,penuh (Tahap A),1,0.963855421686747,,s42:0.9639,True
+efficientnet_b0,test_publik,sederhana,3,0.9947340705634544,0.0009120857333169111,s42:0.9953 | s43:0.9953 | s44:0.9937,True
+efficientnet_b0,test_publik,penuh (Tahap A),1,0.9936808846761453,,s42:0.9937,True
+efficientnet_b0,test_tulisan_tangan,sederhana,3,0.9164658634538152,0.01962536822951105,s42:0.9253 | s43:0.9301 | s44:0.8940,True
+efficientnet_b0,test_tulisan_tangan,penuh (Tahap A),1,0.9614457831325302,,s42:0.9614,True
