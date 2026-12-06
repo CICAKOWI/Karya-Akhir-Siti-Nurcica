@@ -1,37 +1,38 @@
-# Karya Akhir - Siti Nurcica (2023071069)
-Pengenalan Tulisan Tangan Aksara Sunda Berbasis Penulis Independen dengan EfficientNet-B0 dan MobileNetV2
-(RESWARA: Jurnal Riset Ilmu Teknik, LoA dikeluarkan 11 Nov 2026)
+# Karya Akhir: Pengenalan Tulisan Tangan Aksara Sunda Berbasis Penulis Independen dengan EfficientNet-B0 dan MobileNetV2
 
-## 1_Naskah_Jurnal
-- Naskah RESWARA versi revisi reviewer (10.11.2026) dan LoA.
+Siti Nurcica (NIM 2023071069), Program Studi Informatika, Universitas Pembangunan Jaya.
+Pembimbing: Dr. Ida Nurhaida, M.T.
+Artikel: RESWARA: Jurnal Riset Ilmu Teknik, Vol. 5 No. 1, Januari 2027 (LoA No. 0016/LOA/RESWARA/1036/V5.I1/2027).
 
-## 2_Dataset  (dataset final: 7.402 citra = 5.933 publik + 1.469 tulisan tangan, 32 kelas, 46 penulis)
-- dataset_fixed_v5_train.zip + dataset_fixed_v5_val_test_dll.zip : dataset yang dipakai eksperimen akhir
-- distribusi_dataset_v5.csv : jumlah citra per kelas dan subset
-- dataset_25_penulis_baru_per_karakter.zip : citra 25 penulis tahap perluasan (sudah dipotong per karakter)
+Repositori ini berisi kode, hasil eksperimen, model, aplikasi web, dan bahan pengujian penelitian. Struktur folder dan urutan menjalankan kode ada di `README_karya_akhir.md`.
 
-## 3_Kode_Notebook  (urutan jalan)
-1. klasifikasi_aksara_sunda_v7_0_siapkan_dataset.ipynb : menyiapkan dataset
-2. klasifikasi_aksara_sunda_v8_1_tahapA_utama.ipynb : pelatihan utama, 3 seed
-3. kaggle_..._v8_2_tahapB_ablasi.ipynb (+ v8_2b seed 43/44) : studi ablasi
-4. kaggle_..._v8_3_tahapC_cv_penulis.ipynb dan v8_3b : validasi silang 6 lipatan per penulis
-5. kaggle_..._v8_4_tuning_adil.ipynb : tuning adil + resep sederhana
-- preprocessing_aksara.py : pra-pemrosesan (identik dengan backend web)
+## Ringkasan dataset
+- Total 7.402 citra, 32 kelas aksara ngalagena, 46 penulis tulisan tangan.
+- 5.933 citra publik dan 1.469 citra tulisan tangan.
+- Pembagian tulisan tangan berdasarkan penulis (writer-independent); penulis uji tidak muncul di data latih.
 
-## 4_Hasil_Eksperimen
-- tuning_dan_resep_sederhana_v8 : tuning, resep sederhana, manifest split, prediksi per citra, cek citra mirip (dHash)
-- ablasi_v8 : studi ablasi komponen
-- gambar_di_naskah : 7 gambar yang tertanam di naskah (diambil dari file docx)
-- visualisasi_v8_seed42 : confusion matrix dan akurasi per kelas (seed 42, 46 penulis), dibuat ulang dari prediksi_per_citra.csv; akurasinya cocok dengan paper (99,37/99,53 publik; 96,14/96,39 tulisan tangan)
+## Lisensi
+- **Kode** (notebook, skrip, backend FastAPI, frontend React): lisensi MIT, lihat `LICENSE`.
+- **Lisensi MIT tidak berlaku untuk dataset.**
 
-## 5_Model
-- efficientnet_b0_s42.keras, mobilenet_v2_s42.keras : model dataset 46 penulis (v8, seed 42)
+## Ketersediaan data
+**Dataset tulisan tangan** dikumpulkan sendiri dari 46 penulis (rentang usia **[11 sampai 20]** tahun, lingkungan **[Cianjur dan sekitar peneliti]**). Sebagian penulis berusia di bawah 18 tahun. Karena itu data mentah tidak dipublikasikan secara terbuka. Dataset tersedia untuk keperluan akademik non-komersial atas permintaan ke penulis korespondensi, dengan perjanjian penggunaan. Identitas penulis dianonimkan dengan kode penulis.
 
-## 6_Aplikasi_Web
-- Aksara Edu Website (backend FastAPI + frontend React/Vite). Jalankan dengan start.bat.
-  Jalankan "npm install" di folder frontend dulu (node_modules tidak disalin).
+**Dataset publik** berasal dari **[nama dataset dan tautan]**. Cara pembuatan: **[ ... ]**. Jumlah pembuat: **[ ... ]**. Lisensi: **[jenis lisensi, atau "tidak dinyatakan oleh penyedia"]**. Citra publik tidak dapat dipisahkan per penulis, sehingga akurasi pada citra publik bukan hasil pada penulis independen.
 
-## 7_Pengujian
-- black_box : bahan uji black box aplikasi web
-- robustness_kalibrasi : hasil uji ketahanan dan kalibrasi (seed 42)
-- uji_eksternal_ponsel : lembar tulis, skrip potong/evaluasi, scan 8 penulis baru (U01-U08)
+**Kode dan model**: tersedia di repositori ini (folder `3_Kode_Notebook`, `5_Model`, `6_Aplikasi_Web`).
+
+## Etika pengumpulan data
+- Pengumpulan tulisan tangan dilakukan **[dengan persetujuan lisan penulis dan, untuk penulis di bawah 18 tahun, sepengetahuan serta izin pihak sekolah dan orang tua/wali]**.
+- Sebanyak 25 penulis dikumpulkan dengan sepengetahuan SMP IT Manbaul Ghufron; surat pernyataan keaslian dataset ada di `2_Dataset/Surat_Pernyataan_Keaslian_Dataset.pdf`.
+- Data hanya digunakan untuk kepentingan akademik, dan identitas penulis dirahasiakan dengan kode penulis.
+- Penelitian ini tidak melibatkan data pribadi selain citra tulisan tangan karakter tunggal.
+
+## Batasan penelitian
+Hasil berlaku untuk populasi yang diteliti: penulis usia **[11 sampai 20]** tahun dari **[Cianjur dan lingkungan peneliti]**, satu citra per karakter, karakter tunggal. Hasil belum dapat digeneralisasi ke kelompok usia atau wilayah lain, maupun ke tulisan bersambung (kata dan kalimat). Fitur transliterasi pada aplikasi web adalah prototipe demonstrasi (57 kata contoh) dan belum dievaluasi.
+
+## Cara menjalankan
+Lihat `README_karya_akhir.md` (urutan notebook dan cara menjalankan aplikasi web).
+
+## Sitasi
+Nurcica, S. dan Nurhaida, I. (2027). Pengenalan Tulisan Tangan Aksara Sunda Berbasis Penulis Independen dengan EfficientNet-B0 dan MobileNetV2. RESWARA: Jurnal Riset Ilmu Teknik, 5(1).
