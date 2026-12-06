@@ -13,7 +13,7 @@ Pengenalan Tulisan Tangan Aksara Sunda Berbasis Penulis Independen dengan Effici
 ## 3_Kode_Notebook  (urutan jalan)
 1. klasifikasi_aksara_sunda_v7_0_siapkan_dataset.ipynb : menyiapkan dataset
 2. klasifikasi_aksara_sunda_v8_1_tahapA_utama.ipynb : pelatihan utama, 3 seed
-3. kaggle_..._v8_2_tahapB_ablasi.ipynb (+ v8_2b seed 43/44, + versi SUDAH_DIJALANKAN) : studi ablasi
+3. kaggle_..._v8_2_tahapB_ablasi.ipynb (+ v8_2b seed 43/44) : studi ablasi
 4. kaggle_..._v8_3_tahapC_cv_penulis.ipynb dan v8_3b : validasi silang 6 lipatan per penulis
 5. kaggle_..._v8_4_tuning_adil.ipynb : tuning adil + resep sederhana
 - preprocessing_aksara.py : pra-pemrosesan (identik dengan backend web)
