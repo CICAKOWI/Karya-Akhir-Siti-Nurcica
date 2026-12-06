@@ -18,7 +18,8 @@ Repositori ini berisi kode, hasil eksperimen, model, aplikasi web, dan bahan pen
 ## Ketersediaan data
 **Dataset tulisan tangan** dikumpulkan sendiri dari 46 penulis (rentang usia **[11 sampai 20]** tahun, lingkungan **[Cianjur dan sekitar peneliti]**). Sebagian penulis berusia di bawah 18 tahun. Karena itu data mentah tidak dipublikasikan secara terbuka. Dataset tersedia untuk keperluan akademik non-komersial atas permintaan ke penulis korespondensi, dengan perjanjian penggunaan. Identitas penulis dianonimkan dengan kode penulis.
 
-**Dataset publik** berasal dari **[nama dataset dan tautan]**. Cara pembuatan: **[ ... ]**. Jumlah pembuat: **[ ... ]**. Lisensi: **[jenis lisensi, atau "tidak dinyatakan oleh penyedia"]**. Citra publik tidak dapat dipisahkan per penulis, sehingga akurasi pada citra publik bukan hasil pada penulis independen.
+Dataset publik berasal dari Dataset Aksara Sunda oleh Ade Iskandar Zulkarnaen (https://github.com/adeiskandarzulkarnaen/dataset-aksarasunda). Cara pembuatan: citra tulisan tangan digital aksara Sunda (swara, ngalagena, dan ngalagena serapan) berukuran 224×224 piksel berlatar belakang putih. Jumlah pembuat: tidak dinyatakan secara spesifik oleh penyedia pada repositori (repositori dikelola oleh 1 kontributor utama, Ade Iskandar Zulkarnaen, dalam tim peneliti bersama Dede Kurniadi dan Asri Mulyani). Lisensi: Apache License 2.0. Citra publik tidak dapat dipisahkan per penulis, sehingga akurasi pada citra publik bukan hasil pada penulis independen.
+
 
 **Kode dan model**: tersedia di repositori ini (folder `3_Kode_Notebook`, `5_Model`, `6_Aplikasi_Web`).
 
